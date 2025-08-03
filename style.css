@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url(sahel.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    margin: 0;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 50vw;
+    background-color: wheat;
+    height: 800px;
+    margin: 30px;
+    padding: 10px;
+    box-shadow: 20px 20px 50px rgba(0, 0, 0,1);
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.1);
+    overflow: hidden;
+    backdrop-filter: blur(1px);
+}
+
+.container h1 {
+    font-style: italic;
+    font-size: 2rem;
+}
+
+.container p {
+    font-style: italic;
+}
+
+#displayresult {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    border-radius: 30px;
+    height: 160px;
+    width: 225px;
+    padding: 10px;
+    margin: 10px;
+    padding: 10px;
+    font-size: 20px;
+}
+
+#result {
+    font-size: 50px;
+}
+
+#input {
+    width: 100%;
+    border: none;
+    background-color: rgba(248, 248, 248, 0.4);
+    height: 20px;
+    font-size: 20px;
+    border-radius: 7px;
+    margin-bottom: 10px;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+#input::placeholder {
+    color: rgba(209, 226, 240);
+}
+
+#input:focus {
+    outline: none;
+    background-color: rgba(30, 60, 90, 255);
+    color: rgba(209, 226, 240);
+}
+
+.buttons {
+    width: 50%;
+    align-items: center;
+    justify-content: center;
+}
+
+#calculate {
+    background-color: rgba(209, 226, 240);
+    padding: 10px;
+    margin-right: 10px;
+    border: none;
+    outline: none;
+    border-radius: 15px;
+    font-size: 17px;
+    font-weight: bold;
+    transition: background-color 0.5s ease, color 0.5s ease;
+    color: rgba(30, 60, 90, 255);
+}
+
+#calculate:hover {
+    background-color: rgba(30, 60, 90, 255);
+    color: rgba(209, 226, 240);
+    cursor: pointer;
+    transform: scale(0.95);
+}
+
+#reset {
+    background-color: rgba(209, 226, 240);
+    padding: 10px;
+    border: none;
+    outline: none;
+    border-radius: 15px;
+    font-size: 17px;
+    font-weight: bold;
+    transition: background-color 0.5s ease, color 0.5s ease;
+    color: rgba(30, 60, 90, 255);
+}
+
+#reset:hover {
+    background-color: rgba(30, 60, 90, 255);
+    color: rgba(209, 226, 240);
+    cursor: pointer;
+    transform: scale(0.95);
+}
+
+.alert {
+    display: none;
+}
+
+.alert.active {
+    display: block;
+}
+
+.alert2 {
+    display: none;
+}
+
+.alert2.active {
+    display: block;
+}
+
+.alert3 {
+    display: none;
+}
+
+.alert3.active {
+    display: block;
+}
+
+#result {
+    display: none;
+}
+
+#result.active {
+    display: block;
+}
+
+.answer {
+    display: none;
+}
+
+.answer.active {
+    display: block;
+}
+
+.refresh {
+    display: none;
+}
+
+@media (max-width:600px) {
+    .container {
+        width: 80vw;
+    }
+}
+
+@media (max-width:300px) {
+    .container {
+        width: 90vw;
+    }
+
+    .container h1 {
+        font-size: 1rem;
+    }
+
+    .container p {
+        font-size: 0.8rem;
+    }
+    
+    .buttons {
+        font-size: 0.8rem;
+    }
+
+    #input {
+        font-size: 1.2rem;
+    }
+}
